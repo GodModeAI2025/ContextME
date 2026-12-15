@@ -10,7 +10,7 @@ nach **beruflich**, **privat** und **Hobby**, belegt mit Quellen, nachvollziehba
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
-![License](https://img.shields.io/badge/license-Apache--2.0-lightgrey)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 → **[Landingpage ansehen](https://godmodeai2025.github.io/ContextME/)**
 
@@ -325,4 +325,4 @@ cd skill && python3 -c "import json,hashlib,pathlib; m=json.load(open('MANIFEST.
 
 ## Lizenz
 
-[Apache-2.0](LICENSE)
+Privates Forschungs- und Schulungsprojekt. Für die eigenen Beiträge gilt die [MIT-Lizenz](LICENSE).
